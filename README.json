@@ -15,11 +15,11 @@
             "id": 793375104,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T02:29:14Z",
-            "open_issues": 24,
+            "last_commit": "2026-12-02T06:49:22Z",
+            "open_issues": 52,
             "owner": "Shubhamsaboo",
             "repo": "awesome-llm-apps",
-            "stars": 146524,
+            "stars": 146685,
             "topics": [
               "agents",
               "llms",
@@ -41,43 +41,14 @@
             "id": 896335270,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-01T18:09:37Z",
-            "open_issues": 5932,
+            "last_commit": "2026-12-03T01:46:20Z",
+            "open_issues": 6052,
             "owner": "punkpeye",
             "repo": "awesome-mcp-servers",
-            "stars": 98713,
+            "stars": 98766,
             "topics": [
               "ai",
               "mcp"
-            ]
-          },
-          "first_seen": "2026-09-25T12:43:25.108Z"
-        },
-        {
-          "node_type": "item",
-          "title": "awesome-chatgpt-apps",
-          "description": "Companion list cataloging apps in the ChatGPT directory.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A comprehensive directory of every app in OpenAI's official ChatGPT Apps Directory — 330 verified Apps SDK / MCP integrations, organized by category with descriptions and use cases.",
-            "homepage": null,
-            "id": 1228889804,
-            "language": null,
-            "license": "CC0-1.0",
-            "last_commit": "2026-07-02T16:24:31Z",
-            "open_issues": 36,
-            "owner": "rdmgator12",
-            "repo": "awesome-chatgpt-apps",
-            "stars": 18,
-            "topics": [
-              "apps-sdk",
-              "awesome",
-              "awesome-list",
-              "chatgpt",
-              "chatgpt-apps",
-              "mcp",
-              "openai"
             ]
           },
           "first_seen": "2026-09-25T12:43:25.108Z"
@@ -87,16 +58,16 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:18:13.822Z",
+    "last_updated": "2026-12-03T08:55:32.360Z",
     "original_repository_info": {
       "archived": false,
-      "description": "A comprehensive directory of Anthropic's Claude Connectors catalog: 12,351 MCP integrations across both catalog surfaces (curated web directory + in-app catalog incl. community and desktop-extension connectors), plus 129 held pending vendor verification, with per-entry descriptions and use cases.",
+      "description": "A comprehensive directory of Anthropic's Claude Connectors catalog: 13,126 MCP integrations across both catalog surfaces (curated web directory + in-app catalog incl. community and desktop-extension connectors), plus 151 held pending vendor verification, with per-entry descriptions and use cases.",
       "homepage": null,
       "id": 1209861758,
       "language": "Python",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-27T20:14:39Z",
-      "open_issues": 4,
+      "last_commit": "2026-12-03T01:58:28Z",
+      "open_issues": 1,
       "owner": "rdmgator12",
       "repo": "awesome-claude-connectors",
       "stars": 177,
@@ -112,7 +83,7 @@
         "model-context-protocol"
       ]
     },
-    "original_repository_sha": "b1b4d0d1290595a073d5147a4d1249329096c0cf",
+    "original_repository_sha": "7ed6b95a538b49c69551a74170f1520c614be902",
     "enhanced_repository": "enhansome/enhansome-claude-connectors",
     "enhanced_repository_description": null,
     "title": "Awesome List for Claude Connectors with stars"
